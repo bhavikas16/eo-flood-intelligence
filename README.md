@@ -1,5 +1,5 @@
 # EO Flood Intelligence: multimodal flood detection and 72-hour flood-likelihood prediction
-
+**Demo video:** https://youtu.be/_Ma-RctVAmI?si=MbdQuXwcDWjDDtcc  |  **Technical report:** [technical_report.pdf](technical_report.pdf)
 Open-data prototype for an Indian flood-prone study area (Brahmaputra floodplain around **Morigaon, Assam**) that
 
 1. **detects** flooded areas from **Sentinel-1 SAR** by change detection (Sentinel-2 as a cloud-limited cross-check);
